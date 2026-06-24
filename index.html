@@ -273,11 +273,12 @@
                     <p class="text-danko-sky text-sm">Kostenfrei für Gewerbetreibende in Potsdam und Umgebung</p>
                 </div>
 
-                <form action="mailto:danko.fensterreinigung@gmail.com" method="post" enctype="text/plain" class="p-8 sm:p-12 space-y-6">
+                <!-- PLUGGED IN: FORMSPREE ENDPOINT -->
+                <form action="https://formspree.io/f/xkolokav" method="POST" class="p-8 sm:p-12 space-y-6">
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
                         <div>
                             <label class="block text-xs font-bold text-slate-700 uppercase mb-2">Firmenname / Branche *</label>
-                            <input type="text" name="Firma" required placeholder="z.B. Café am Luisenplatz / Gastronomie" class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:outline-none focus:ring-2 focus:ring-danko-blue focus:border-transparent transition-all">
+                            <input type="text" name="Firmenname_Branche" required placeholder="z.B. Café am Luisenplatz / Gastronomie" class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:outline-none focus:ring-2 focus:ring-danko-blue focus:border-transparent transition-all">
                         </div>
                         <div>
                             <label class="block text-xs font-bold text-slate-700 uppercase mb-2">Ansprechpartner *</label>
@@ -288,7 +289,8 @@
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
                         <div>
                             <label class="block text-xs font-bold text-slate-700 uppercase mb-2">E-Mail-Adresse *</label>
-                            <input type="email" name="Email" required placeholder="mail@unternehmen.de" class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:outline-none focus:ring-2 focus:ring-danko-blue focus:border-transparent transition-all">
+                            <!-- NOTE: 'email' is strictly lowercase so Formspree recognizes it for your "Hit Reply" function -->
+                            <input type="email" name="email" required placeholder="mail@unternehmen.de" class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:outline-none focus:ring-2 focus:ring-danko-blue focus:border-transparent transition-all">
                         </div>
                         <div>
                             <label class="block text-xs font-bold text-slate-700 uppercase mb-2">Telefonnummer *</label>
@@ -307,7 +309,7 @@
                         </div>
                         <div>
                             <label class="block text-xs font-bold text-slate-700 uppercase mb-2">Geschätzte Glasfläche</label>
-                            <select name="Fläche" class="w-full px-4 py-3 rounded-lg border border-slate-300 bg-white focus:outline-none focus:ring-2 focus:ring-danko-blue transition-all">
+                            <select name="Glasflaeche" class="w-full px-4 py-3 rounded-lg border border-slate-300 bg-white focus:outline-none focus:ring-2 focus:ring-danko-blue transition-all">
                                 <option>Kleine Fläche (bis 20 m²)</option>
                                 <option>Mittlere Fläche (20 - 50 m²)</option>
                                 <option>Große Fläche (ab 50 m²)</option>
@@ -318,7 +320,7 @@
 
                     <div>
                         <label class="block text-xs font-bold text-slate-700 uppercase mb-2">Adresse in Potsdam & kurze Beschreibung</label>
-                        <textarea rows="3" name="Nachricht" placeholder="Straße, Hausnummer und kurze Info (z.B. EG-Schaufenster, 2. OG Büro, Wintergarten vorhanden?)..." class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:outline-none focus:ring-2 focus:ring-danko-blue transition-all"></textarea>
+                        <textarea rows="3" name="Adresse_und_Objektbeschreibung" placeholder="Straße, Hausnummer und kurze Info (z.B. EG-Schaufenster, 2. OG Büro, Wintergarten vorhanden?)..." class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:outline-none focus:ring-2 focus:ring-danko-blue transition-all"></textarea>
                     </div>
 
                     <button type="submit" class="w-full bg-danko-blue hover:bg-danko-navy text-white font-bold py-4 rounded-xl transition-all duration-300 shadow-md hover:shadow-xl flex items-center justify-center gap-2 text-base hover:-translate-y-0.5">
